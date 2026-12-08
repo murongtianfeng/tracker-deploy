@@ -1,0 +1,16 @@
+{
+  "name": "task-tracker",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "nodeVersion": "22.11.0",
+  "headers": [
+    {
+      "source": "/api/*",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate" },
+        { "key": "Vary", "value": "Cookie" }
+      ]
+    }
+  ]
+}
